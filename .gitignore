@@ -1,0 +1,12 @@
+# Fisiere generate la build
+bin/
+obj/
+
+# Setari de editor
+.vs/
+.vscode/
+*.user
+
+# Contine parola bazei de date
+appsettings.Development.json
+.env
